@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Pendidikan</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+    <h1>Dashboard Statistik Mahasiswa</h1>
+    <p>Grafik diambil dari database MySQL</p>
+
+    
+
+
+    <h2>Grafik 1: Jumlah Mahasiswa Aktif per Program Studi
+    <div id="chart"></div>
+
+    <script src="/js/chart.js"></script>
+</body>
+</html>
+
+
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="/js/chart.js"></script>
+
+<h2>Grafik 2: Tren Mahasiswa Aktif</h2>
+<div id="lineChart"></div>
+
+<h2>Grafik 3: Distribusi Mahasiswa Aktif per Prodi</h2>
+<div id="pieChart"></div>
+
+<h2>Grafik 4: Jumlah Lulusan per Prodi</h2>
+<div id="graduateChart"></div>
+
+<h2>Grafik 5: Tren Mahasiswa Aktif (Area Chart)</h2>
+<div id="areaChart"></div>
+
+<h2>Grafik 6: Tahun vs Jumlah Lulusan</h2>
+<div id="scatterChart"></div>
+
+
+<h2>Data Mahasiswa</h2>
+<table border="1" cellpadding="5">
+  <thead>
+    <tr>
+      <th>Tahun</th>
+      <th>Prodi</th>
+      <th>Mahasiswa Aktif</th>
+      <th>Lulusan</th>
+    </tr>
+  </thead>
+  <tbody id="dataTable"></tbody>
+</table>
